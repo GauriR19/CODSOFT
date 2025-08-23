@@ -40,6 +40,3 @@ Each task demonstrates fundamental AI/ML concepts, ranging from rule-based syste
 
 ---
 
-## 📌 Author
-👩‍💻 **Gauri Rana**  
-AI Internship @ CODESOFT
